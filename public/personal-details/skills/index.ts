@@ -76,6 +76,12 @@ export const skills = {
     "System Integration"
   ],
 
+  "practices": [
+    "Architecture & Design Reviews",
+    "Sprint Planning",
+    "Mentoring"
+  ],
+
   "caching": [
     "Redis",
     "CDN Caching",

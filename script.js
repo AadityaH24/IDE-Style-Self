@@ -1,7 +1,6 @@
 const data = window.resumeData;
 const files = data.files;
 const email = (files["contact.md"].lines.find(l => l.startsWith("Email:")) || "").replace("Email: ", "").trim();
-const phone = (files["about.md"].lines.find(l => l.startsWith("- Phone:")) || "").replace("- Phone: ", "").trim();
 const linkedin = "https://linkedin.com/in/aaditya-hemant";
 
 function createCopyBtn(text) {
@@ -62,16 +61,8 @@ function renderEditor() {
   editorBody.classList.add("fading");
 
   window.setTimeout(() => {
-    let previewHtml = file.html;
-    if (previewHtml && previewMode) {
-      previewHtml = previewHtml.replace(
-        /(\+91 \d{10})/,
-        '<span data-copy-field="phone">$1</span>'
-      );
-    }
-
-    const body = previewHtml && previewMode
-      ? `<div class="markdown-preview">${previewHtml}</div>`
+    const body = file.html && previewMode
+      ? `<div class="markdown-preview">${file.html}</div>`
       : (file.code || file.lines).map((line, index) => renderLine(
           file.lines ? escapeHtml(line) : highlightCode(line), index
         )).join("");
@@ -84,12 +75,6 @@ function renderEditor() {
       const mailto = editorBody.querySelector('a[href^="mailto:"]');
       if (mailto && !mailto.nextElementSibling?.classList.contains("copy-btn")) {
         mailto.after(createCopyBtn(email));
-      }
-
-      // Phone copy
-      const phoneEl = editorBody.querySelector('[data-copy-field="phone"]');
-      if (phoneEl && !phoneEl.nextElementSibling?.classList.contains("copy-btn")) {
-        phoneEl.after(createCopyBtn(phone));
       }
 
       // LinkedIn & GitHub copy
@@ -355,7 +340,7 @@ function runCommand(command) {
 
   if (normalized === "contact") {
     terminalInput.value = "";
-    terminalOutput.innerHTML += `\n<span class="cmd">$ contact</span>\nPhone: +91 9619654093\nEmail: aadityahemant24@gmail.com\nWebsite: https://aadityah24.github.io/IDE-Style-Self/\nLinkedIn: https://linkedin.com/in/aaditya-hemant\nGitHub: https://github.com/AadityaH24\n`;
+    terminalOutput.innerHTML += `\n<span class="cmd">$ contact</span>\nEmail: aadityahemant24@gmail.com\nWebsite: https://aadityah24.github.io/IDE-Style-Self/\nLinkedIn: https://linkedin.com/in/aaditya-hemant\nGitHub: https://github.com/AadityaH24\n`;
     terminalOutput.scrollTop = terminalOutput.scrollHeight;
     return true;
   }
