@@ -78,7 +78,9 @@ export const skills = {
 
   "practices": [
     "Architecture & Design Reviews",
+    "Solution Design",
     "Sprint Planning",
+    "Backlog Prioritization",
     "Mentoring"
   ],
 
