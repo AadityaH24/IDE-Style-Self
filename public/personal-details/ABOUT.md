@@ -5,7 +5,7 @@
 - Phone: +91 9619654093
 - Email: aadityahemant24@gmail.com
 - LinkedIn: [linkedin.com/in/aaditya-hemant](https://linkedin.com/in/aaditya-hemant)
-- GitHub: [github.com/aaditya-hemant](https://github.com/aaditya-hemant)
+- GitHub: [github.com/AadityaH24](https://github.com/AadityaH24)
 - Location: Pune, India | Open to Relocation
 - [Download Resume](./resume.pdf)
 

@@ -64,8 +64,6 @@ The workflow:
 - Continue only when healthy
 - Retry automatically if required
 
-This is a nice architectural decision because it shows you chose the right tool instead of putting everything into Step Functions.
-
 ### Status Tracking
 
 Tracked progress across every migration stage.
