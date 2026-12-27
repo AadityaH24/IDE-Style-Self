@@ -197,11 +197,18 @@ a {
   overflow: hidden;
 }
 
-.tabs {
+.tab-bar {
   display: flex;
-  overflow-x: auto;
+  min-width: 0;
   background: #181818;
   border-bottom: 1px solid var(--border);
+}
+
+.tabs {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
 }
 
 .tab {
@@ -230,7 +237,7 @@ a {
 
 .view-toggle {
   display: flex;
-  margin-left: auto;
+  flex-shrink: 0;
   align-items: center;
   gap: 0;
   border-left: 1px solid var(--border);
