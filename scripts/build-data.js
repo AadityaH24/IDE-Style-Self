@@ -66,7 +66,9 @@ const experienceFiles = [
     terminalLines: [
       "$ cat experience/bajaj-finserv.md",
       "senior-software-engineer at Bajaj Finserv",
-      "shipped cache management platform v2",
+      "leading a team of 4 developers",
+      "shipped cache operations platform v2",
+      "built the pagegen and cms migration platforms",
       "software-engineer at Bajaj Finserv",
       "sso-integration across partner apps",
       "",
@@ -118,7 +120,7 @@ const projects = [
     key: "projects/cache-platform.md",
     name: "Cache Operations Platform",
     data: cachePlatform,
-    termStack: "aws-lambda step-functions sqs akamai aem elasticsearch newrelic",
+    termStack: "go aws-lambda step-functions sqs akamai aem elasticsearch newrelic",
     termResult: "automated enterprise cache ops across multiple domains",
   },
   {
@@ -132,7 +134,7 @@ const projects = [
     key: "projects/content-migration.md",
     name: "Content Migration Engine",
     data: contentMigration,
-    termStack: "aws-lambda step-functions sqs s3 aem cf360",
+    termStack: "go aws-lambda step-functions sqs s3 aem cf360",
     termResult: "120K+ pages migrated, 98 component types",
   },
   {
