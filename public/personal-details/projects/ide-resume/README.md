@@ -21,7 +21,7 @@ Content lives as flat markdown files. A Node.js build script reads them at build
 
 - File tree with collapsible folders and file-type icons (M for markdown, {} for JSON)
 - Tabbed editor with Preview/Raw toggle for markdown files
-- Copy buttons injected next to email, phone, LinkedIn, and GitHub links
+- Copy buttons injected next to email, LinkedIn, and GitHub links
 - Open/Download resume buttons for the PDF
 
 ### Terminal

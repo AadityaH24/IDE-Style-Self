@@ -66,7 +66,7 @@ const experienceFiles = [
     terminalLines: [
       "$ cat experience/bajaj-finserv.md",
       "senior-software-engineer at Bajaj Finserv",
-      "leading a team of 4 developers",
+      "architecture, hld/lld, sprint planning, mentoring",
       "shipped cache operations platform v2",
       "built the pagegen and cms migration platforms",
       "software-engineer at Bajaj Finserv",
@@ -216,7 +216,6 @@ files["contact.md"] = {
   lines: [
     "# Contact",
     "",
-    "Phone: +91 9619654093",
     "Email: aadityahemant24@gmail.com",
     "LinkedIn: https://linkedin.com/in/aaditya-hemant",
     "GitHub: https://github.com/AadityaH24",
@@ -227,7 +226,6 @@ files["contact.md"] = {
   html: marked.parse([
     "# Contact",
     "",
-    "Phone: +91 9619654093",
     "Email: aadityahemant24@gmail.com",
     "LinkedIn: https://linkedin.com/in/aaditya-hemant",
     "GitHub: https://github.com/AadityaH24",
@@ -242,7 +240,6 @@ files["contact.md"] = {
     "",
     "{",
     '  "email": "aadityahemant24@gmail.com",',
-    '  "phone": "+91 9619654093",',
     '  "linkedin": "https://linkedin.com/in/aaditya-hemant",',
     '  "github": "https://github.com/AadityaH24"',
     "}",
