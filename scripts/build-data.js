@@ -68,7 +68,7 @@ const experienceFiles = [
       "senior-software-engineer at Bajaj Finserv",
       "architecture, hld/lld, sprint planning, mentoring",
       "shipped cache operations platform v2",
-      "built the pagegen and cms migration platforms",
+      "built the cms migration platform",
       "software-engineer at Bajaj Finserv",
       "sso-integration across partner apps",
       "",
