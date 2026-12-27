@@ -17,6 +17,7 @@ let activeFile = "about.md";
 let previewMode = true;
 
 const tabsEl = document.querySelector("#tabs");
+const viewToggle = document.querySelector("#viewToggle");
 const editorBody = document.querySelector("#editorBody");
 const terminalOutput = document.querySelector("#terminalOutput");
 const fileButtons = document.querySelectorAll(".file-item");
@@ -123,16 +124,23 @@ function renderEditor() {
 }
 
 function renderTabs() {
+  const scrollLeft = tabsEl.scrollLeft;
   tabsEl.innerHTML = openTabs.map((fileName) => `
     <button class="tab ${fileName === activeFile ? "active" : ""}" type="button" role="tab" aria-selected="${fileName === activeFile}" data-tab="${fileName}">
       <span>${fileName.split("/").pop()}</span><span class="tab-close">x</span>
     </button>
-  `).join("") + `
-    <div class="view-toggle">
-      <button type="button" class="${previewMode ? "active" : ""}" data-view="preview">Preview</button>
-      <button type="button" class="${previewMode ? "" : "active"}" data-view="raw">Raw</button>
-    </div>
+  `).join("");
+  viewToggle.innerHTML = `
+    <button type="button" class="${previewMode ? "active" : ""}" data-view="preview">Preview</button>
+    <button type="button" class="${previewMode ? "" : "active"}" data-view="raw">Raw</button>
   `;
+
+  // Re-rendering resets the scroll position, so restore it and reveal the active tab.
+  tabsEl.scrollLeft = scrollLeft;
+  const bar = tabsEl.getBoundingClientRect();
+  const tab = tabsEl.querySelector(".tab.active").getBoundingClientRect();
+  if (tab.left < bar.left) tabsEl.scrollLeft += tab.left - bar.left;
+  else if (tab.right > bar.right) tabsEl.scrollLeft += tab.right - bar.right;
 }
 
 let hasShownHelp = false;
@@ -198,16 +206,15 @@ fileButtons.forEach((button) => {
   button.addEventListener("click", () => setActiveFile(button.dataset.file));
 });
 
-tabsEl.addEventListener("click", (event) => {
+viewToggle.addEventListener("click", (event) => {
   const toggleBtn = event.target.closest("[data-view]");
-  if (toggleBtn) {
-    const view = toggleBtn.dataset.view;
-    previewMode = view === "preview";
-    renderTabs();
-    renderEditor();
-    return;
-  }
+  if (!toggleBtn) return;
+  previewMode = toggleBtn.dataset.view === "preview";
+  renderTabs();
+  renderEditor();
+});
 
+tabsEl.addEventListener("click", (event) => {
   const tab = event.target.closest(".tab");
   if (!tab) return;
 
@@ -299,6 +306,26 @@ function generateCommandsHelp() {
   ].join("\n");
 }
 
+function listFolder(folder) {
+  const names = Object.keys(files)
+    .filter((key) => key.startsWith(folder))
+    .map((key) => key.slice(folder.length));
+  return [folder, ...names.map((name, i) => (i === names.length - 1 ? "└── " : "├── ") + name)].join("\n");
+}
+
+// Accepts a full path or just the file name.
+function findFile(name) {
+  return Object.keys(files).find((key) => key === name || key.split("/").pop() === name);
+}
+
+function careerUptime() {
+  const now = new Date();
+  const months = (now.getFullYear() - 2023) * 12 + now.getMonth(); // since Jan 2023
+  const plural = (count, unit) => `${count} ${unit}${count === 1 ? "" : "s"}`;
+  const years = plural(Math.floor(months / 12), "Year");
+  return months % 12 ? `${years} ${plural(months % 12, "Month")}` : years;
+}
+
 function runCommand(command) {
   const normalized = command.trim();
   terminalForm.classList.remove("invalid");
@@ -328,7 +355,7 @@ function runCommand(command) {
 
   if (normalized === "contact") {
     terminalInput.value = "";
-    terminalOutput.innerHTML += `\n<span class="cmd">$ contact</span>\nPhone: +91 9619654093\nEmail: aadityahemant24@gmail.com\nWebsite: https://aadityah24.github.io/IDE-Style-Self/\nLinkedIn: https://linkedin.com/in/aaditya-hemant\nGitHub: https://github.com/aaditya-hemant\n`;
+    terminalOutput.innerHTML += `\n<span class="cmd">$ contact</span>\nPhone: +91 9619654093\nEmail: aadityahemant24@gmail.com\nWebsite: https://aadityah24.github.io/IDE-Style-Self/\nLinkedIn: https://linkedin.com/in/aaditya-hemant\nGitHub: https://github.com/AadityaH24\n`;
     terminalOutput.scrollTop = terminalOutput.scrollHeight;
     return true;
   }
@@ -342,19 +369,21 @@ function runCommand(command) {
 
   if (normalized === "uptime") {
     terminalInput.value = "";
-    terminalOutput.innerHTML += `\n<span class="cmd">$ uptime</span>\nCareer Uptime\nSince Jan 2023\n3 Years 6 Months\nNo critical outages.\n`;
+    terminalOutput.innerHTML += `\n<span class="cmd">$ uptime</span>\nCareer Uptime\nSince Jan 2023\n${careerUptime()}\nNo critical outages.\n`;
     terminalOutput.scrollTop = terminalOutput.scrollHeight;
     return true;
   }
 
-  if (normalized === "ls experience/") {
+  const folder = normalized.match(/^ls (projects|experience)\/?$/);
+  if (folder) {
     terminalInput.value = "";
-    terminalOutput.innerHTML += `\n<span class="cmd">$ ls experience/</span>\nexperience/\n├── bajaj-finserv.md\n└── atsuya.md\n`;
+    terminalOutput.innerHTML += `\n<span class="cmd">$ ${normalized}</span>\n${escapeHtml(listFolder(`${folder[1]}/`))}\n`;
     terminalOutput.scrollTop = terminalOutput.scrollHeight;
     return true;
   }
 
-  const nextFile = commands[normalized];
+  const nextFile = commands[normalized]
+    || (normalized.startsWith("cat ") && findFile(normalized.slice(4).trim()));
 
   if (!nextFile) {
     terminalForm.classList.add("invalid");

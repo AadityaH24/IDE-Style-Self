@@ -11,7 +11,7 @@ window.resumeData = {
         "- Phone: +91 9619654093",
         "- Email: aadityahemant24@gmail.com",
         "- LinkedIn: [linkedin.com/in/aaditya-hemant](https://linkedin.com/in/aaditya-hemant)",
-        "- GitHub: [github.com/aaditya-hemant](https://github.com/aaditya-hemant)",
+        "- GitHub: [github.com/AadityaH24](https://github.com/AadityaH24)",
         "- Location: Pune, India | Open to Relocation",
         "- [Download Resume](./resume.pdf)",
         "",
@@ -38,7 +38,7 @@ window.resumeData = {
         "",
         "- **AWS Certified Cloud Practitioner** — June 2022 (Amazon Web Services)"
       ],
-      "html": "<h1>Aaditya H Chattankatil</h1>\n<p><strong>Backend Software Engineer</strong> | Platform &amp; Cloud Engineering</p>\n<ul>\n<li>Phone: +91 9619654093</li>\n<li>Email: <a href=\"mailto:aadityahemant24@gmail.com\">aadityahemant24@gmail.com</a></li>\n<li>LinkedIn: <a href=\"https://linkedin.com/in/aaditya-hemant\">linkedin.com/in/aaditya-hemant</a></li>\n<li>GitHub: <a href=\"https://github.com/aaditya-hemant\">github.com/aaditya-hemant</a></li>\n<li>Location: Pune, India | Open to Relocation</li>\n<li><a href=\"./resume.pdf\">Download Resume</a></li>\n</ul>\n<h2>Summary</h2>\n<p>Backend Software Engineer specializing in Platform &amp; Cloud Engineering, with 3+ years of experience designing scalable backend systems, distributed platforms, and cloud-native applications.</p>\n<p>Experienced in building high-throughput REST APIs serving 20M+ daily requests, configuration-driven platforms, event-driven workflows, and operational tooling that automate complex enterprise processes. My work spans serverless architectures, workflow orchestration, content platforms, cache management, and internal developer productivity.</p>\n<p>I enjoy designing reliable systems that simplify operations, scale gracefully, and become foundational platforms for engineering teams.</p>\n<h2>Core Expertise</h2>\n<ul>\n<li>Distributed Systems</li>\n<li>Large-scale REST APIs</li>\n<li>Serverless Architectures</li>\n<li>Event-Driven Systems</li>\n<li>Workflow Orchestration</li>\n<li>Platform Engineering</li>\n<li>Enterprise Integrations</li>\n<li>Operational Tooling &amp; Automation</li>\n</ul>\n<h2>Certifications</h2>\n<ul>\n<li><strong>AWS Certified Cloud Practitioner</strong> — June 2022 (Amazon Web Services)</li>\n</ul>\n",
+      "html": "<h1>Aaditya H Chattankatil</h1>\n<p><strong>Backend Software Engineer</strong> | Platform &amp; Cloud Engineering</p>\n<ul>\n<li>Phone: +91 9619654093</li>\n<li>Email: <a href=\"mailto:aadityahemant24@gmail.com\">aadityahemant24@gmail.com</a></li>\n<li>LinkedIn: <a href=\"https://linkedin.com/in/aaditya-hemant\">linkedin.com/in/aaditya-hemant</a></li>\n<li>GitHub: <a href=\"https://github.com/AadityaH24\">github.com/AadityaH24</a></li>\n<li>Location: Pune, India | Open to Relocation</li>\n<li><a href=\"./resume.pdf\">Download Resume</a></li>\n</ul>\n<h2>Summary</h2>\n<p>Backend Software Engineer specializing in Platform &amp; Cloud Engineering, with 3+ years of experience designing scalable backend systems, distributed platforms, and cloud-native applications.</p>\n<p>Experienced in building high-throughput REST APIs serving 20M+ daily requests, configuration-driven platforms, event-driven workflows, and operational tooling that automate complex enterprise processes. My work spans serverless architectures, workflow orchestration, content platforms, cache management, and internal developer productivity.</p>\n<p>I enjoy designing reliable systems that simplify operations, scale gracefully, and become foundational platforms for engineering teams.</p>\n<h2>Core Expertise</h2>\n<ul>\n<li>Distributed Systems</li>\n<li>Large-scale REST APIs</li>\n<li>Serverless Architectures</li>\n<li>Event-Driven Systems</li>\n<li>Workflow Orchestration</li>\n<li>Platform Engineering</li>\n<li>Enterprise Integrations</li>\n<li>Operational Tooling &amp; Automation</li>\n</ul>\n<h2>Certifications</h2>\n<ul>\n<li><strong>AWS Certified Cloud Practitioner</strong> — June 2022 (Amazon Web Services)</li>\n</ul>\n",
       "terminal": [
         "> loading profile...",
         "> status: online",
@@ -343,8 +343,6 @@ window.resumeData = {
         "- Continue only when healthy",
         "- Retry automatically if required",
         "",
-        "This is a nice architectural decision because it shows you chose the right tool instead of putting everything into Step Functions.",
-        "",
         "### Status Tracking",
         "",
         "Tracked progress across every migration stage.",
@@ -363,7 +361,7 @@ window.resumeData = {
         "This gave business users visibility into long-running migrations.",
         ""
       ],
-      "html": "<h1>Content Migration Engine</h1>\n<p>Designed and developed a configuration-driven migration platform to migrate content from AEM to CF360 at enterprise scale. Rather than building one-off migration scripts, the platform used runtime-selectable JSON configuration files to support different page structures, templates, and component mappings across multiple migrations.</p>\n<h2>My Ownership</h2>\n<ul>\n<li>End-to-end backend architecture</li>\n<li>AWS Lambda orchestration</li>\n<li>Amazon SQS integration</li>\n<li>AWS Step Functions workflow</li>\n<li>Amazon S3 configuration management</li>\n<li>Migration APIs</li>\n<li>Transformation engine</li>\n<li>Status tracking</li>\n<li>Cloud configuration (excluding VPN/security provisioning handled by DevOps)</li>\n</ul>\n<h2>Key Engineering Decisions</h2>\n<h3>Configuration-driven migrations</h3>\n<p>Migration rules were stored as JSON configuration files in S3 and selected during migration startup.</p>\n<p>This allowed:</p>\n<ul>\n<li>Different migrations to reuse the same engine</li>\n<li>Support for multiple page structures</li>\n<li>Support for different template mappings</li>\n<li>Reduced need for code changes</li>\n</ul>\n<h3>Transformation Engine</h3>\n<p>Handled:</p>\n<ul>\n<li>Field mapping</li>\n<li>Component ID mapping</li>\n<li>Nested list transformations</li>\n<li>Rich text conversion</li>\n<li>Page/component relationship mapping</li>\n<li>Rule-based template detection</li>\n</ul>\n<h3>Scale</h3>\n<ul>\n<li>120,000+ pages</li>\n<li>98 component types</li>\n<li>Batch-based migration pipeline</li>\n</ul>\n<h3>Reliability</h3>\n<p>Implemented:</p>\n<ul>\n<li>Automatic retries for transient failures</li>\n<li>Identification and tracking of non-retryable pages</li>\n<li>Error reporting throughout migration lifecycle</li>\n</ul>\n<h3>Controlled Ingestion</h3>\n<p>Used Step Functions specifically for page ingestion because CF360 could not be overwhelmed.</p>\n<p>The workflow:</p>\n<ul>\n<li>Push a batch</li>\n<li>Wait</li>\n<li>Check CF360 health</li>\n<li>Continue only when healthy</li>\n<li>Retry automatically if required</li>\n</ul>\n<p>This is a nice architectural decision because it shows you chose the right tool instead of putting everything into Step Functions.</p>\n<h3>Status Tracking</h3>\n<p>Tracked progress across every migration stage.</p>\n<p>Examples include:</p>\n<ul>\n<li>AEM extraction started</li>\n<li>AEM extraction completed</li>\n<li>Components transformed</li>\n<li>Components pushed</li>\n<li>Components reviewed</li>\n<li>Pages transformed</li>\n<li>Pages ingested</li>\n<li>Failure state with detailed errors</li>\n</ul>\n<p>This gave business users visibility into long-running migrations.</p>\n",
+      "html": "<h1>Content Migration Engine</h1>\n<p>Designed and developed a configuration-driven migration platform to migrate content from AEM to CF360 at enterprise scale. Rather than building one-off migration scripts, the platform used runtime-selectable JSON configuration files to support different page structures, templates, and component mappings across multiple migrations.</p>\n<h2>My Ownership</h2>\n<ul>\n<li>End-to-end backend architecture</li>\n<li>AWS Lambda orchestration</li>\n<li>Amazon SQS integration</li>\n<li>AWS Step Functions workflow</li>\n<li>Amazon S3 configuration management</li>\n<li>Migration APIs</li>\n<li>Transformation engine</li>\n<li>Status tracking</li>\n<li>Cloud configuration (excluding VPN/security provisioning handled by DevOps)</li>\n</ul>\n<h2>Key Engineering Decisions</h2>\n<h3>Configuration-driven migrations</h3>\n<p>Migration rules were stored as JSON configuration files in S3 and selected during migration startup.</p>\n<p>This allowed:</p>\n<ul>\n<li>Different migrations to reuse the same engine</li>\n<li>Support for multiple page structures</li>\n<li>Support for different template mappings</li>\n<li>Reduced need for code changes</li>\n</ul>\n<h3>Transformation Engine</h3>\n<p>Handled:</p>\n<ul>\n<li>Field mapping</li>\n<li>Component ID mapping</li>\n<li>Nested list transformations</li>\n<li>Rich text conversion</li>\n<li>Page/component relationship mapping</li>\n<li>Rule-based template detection</li>\n</ul>\n<h3>Scale</h3>\n<ul>\n<li>120,000+ pages</li>\n<li>98 component types</li>\n<li>Batch-based migration pipeline</li>\n</ul>\n<h3>Reliability</h3>\n<p>Implemented:</p>\n<ul>\n<li>Automatic retries for transient failures</li>\n<li>Identification and tracking of non-retryable pages</li>\n<li>Error reporting throughout migration lifecycle</li>\n</ul>\n<h3>Controlled Ingestion</h3>\n<p>Used Step Functions specifically for page ingestion because CF360 could not be overwhelmed.</p>\n<p>The workflow:</p>\n<ul>\n<li>Push a batch</li>\n<li>Wait</li>\n<li>Check CF360 health</li>\n<li>Continue only when healthy</li>\n<li>Retry automatically if required</li>\n</ul>\n<h3>Status Tracking</h3>\n<p>Tracked progress across every migration stage.</p>\n<p>Examples include:</p>\n<ul>\n<li>AEM extraction started</li>\n<li>AEM extraction completed</li>\n<li>Components transformed</li>\n<li>Components pushed</li>\n<li>Components reviewed</li>\n<li>Pages transformed</li>\n<li>Pages ingested</li>\n<li>Failure state with detailed errors</li>\n</ul>\n<p>This gave business users visibility into long-running migrations.</p>\n",
       "terminal": [
         "$ npm run build -- content-migration-engine",
         "compile... ok",
@@ -594,12 +592,12 @@ window.resumeData = {
         "Phone: +91 9619654093",
         "Email: aadityahemant24@gmail.com",
         "LinkedIn: https://linkedin.com/in/aaditya-hemant",
-        "GitHub: https://github.com/aaditya-hemant",
+        "GitHub: https://github.com/AadityaH24",
         "[Download Resume](./resume.pdf)",
         "",
         "Open to software engineering, backend, platform, and distributed systems roles."
       ],
-      "html": "<h1>Contact</h1>\n<p>Phone: +91 9619654093<br>Email: <a href=\"mailto:aadityahemant24@gmail.com\">aadityahemant24@gmail.com</a><br>LinkedIn: <a href=\"https://linkedin.com/in/aaditya-hemant\">https://linkedin.com/in/aaditya-hemant</a><br>GitHub: <a href=\"https://github.com/aaditya-hemant\">https://github.com/aaditya-hemant</a><br><a href=\"./resume.pdf\">Download Resume</a></p>\n<p>Open to software engineering, backend, platform, and distributed systems roles.</p>\n",
+      "html": "<h1>Contact</h1>\n<p>Phone: +91 9619654093<br>Email: <a href=\"mailto:aadityahemant24@gmail.com\">aadityahemant24@gmail.com</a><br>LinkedIn: <a href=\"https://linkedin.com/in/aaditya-hemant\">https://linkedin.com/in/aaditya-hemant</a><br>GitHub: <a href=\"https://github.com/AadityaH24\">https://github.com/AadityaH24</a><br><a href=\"./resume.pdf\">Download Resume</a></p>\n<p>Open to software engineering, backend, platform, and distributed systems roles.</p>\n",
       "terminal": [
         "$ curl /api/contact",
         "HTTP/1.1 200 OK",
@@ -609,7 +607,7 @@ window.resumeData = {
         "  \"email\": \"aadityahemant24@gmail.com\",",
         "  \"phone\": \"+91 9619654093\",",
         "  \"linkedin\": \"https://linkedin.com/in/aaditya-hemant\",",
-        "  \"github\": \"https://github.com/aaditya-hemant\"",
+        "  \"github\": \"https://github.com/AadityaH24\"",
         "}"
       ]
     }
@@ -621,10 +619,8 @@ window.resumeData = {
     "cat experience/bajaj-finserv.md": "experience/bajaj-finserv.md",
     "cat experience/atsuya.md": "experience/atsuya.md",
     "cat education.md": "education.md",
-    "ls projects/": "projects/cache-platform.md",
     "cat projects/cache-platform.md": "projects/cache-platform.md",
     "cat projects/ai-cli.md": "projects/ai-cli.md",
-    "cat projects/cms-migration.md": "projects/cms-migration.md",
     "cat skills.json": "skills.json",
     "cat contact.md": "contact.md",
     "cat resume.pdf": "contact.md",
