@@ -35,7 +35,7 @@ Skills are stored as TypeScript object exports in `skills/index.ts`. The build s
 - **File-type icons** — `.md` files show a blue **M**, `.json` files show `{}` in yellow, folders show `▾`/`▸` chevrons
 - **Tabbed editor** — clicking a sidebar item opens a tab; multiple tabs can be open at once
 - **Preview / Raw toggle** — markdown files render as HTML by default; click "Raw" to see the source
-- **Copy buttons** — email, phone, LinkedIn, and GitHub links get an icon-only clipboard button; clicking copies the value and shows a checkmark briefly
+- **Copy buttons** — email, LinkedIn, and GitHub links get an icon-only clipboard button; clicking copies the value and shows a checkmark briefly
 - **Open/Download Resume** — PDF links show two buttons: "Open Resume" (opens in new tab) and a download icon
 
 ### Terminal pane
@@ -60,7 +60,7 @@ The terminal is not an interactive shell — it shows pre-scripted output tied t
 | `ls projects/` | List project files |
 | `ls experience/` | List experience files |
 | `resume` | Open resume PDF |
-| `contact` | Show phone, email, website, LinkedIn, GitHub |
+| `contact` | Show email, website, LinkedIn, GitHub |
 | `coffee` | ☕ Easter egg |
 | `uptime` | Career uptime |
 

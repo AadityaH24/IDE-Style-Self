@@ -26,7 +26,7 @@ Designed and built an enterprise platform to orchestrate cache invalidation and 
 - Akamai NetStorage
 - Elasticsearch
 - New Relic
-- AWS Lambda
+- AWS Lambda (Go)
 - Step Functions
 - SQS
 

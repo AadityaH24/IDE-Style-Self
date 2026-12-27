@@ -66,7 +66,9 @@ const experienceFiles = [
     terminalLines: [
       "$ cat experience/bajaj-finserv.md",
       "senior-software-engineer at Bajaj Finserv",
-      "shipped cache management platform v2",
+      "architecture, hld/lld, sprint planning, mentoring",
+      "shipped cache operations platform v2",
+      "built the cms migration platform",
       "software-engineer at Bajaj Finserv",
       "sso-integration across partner apps",
       "",
@@ -118,7 +120,7 @@ const projects = [
     key: "projects/cache-platform.md",
     name: "Cache Operations Platform",
     data: cachePlatform,
-    termStack: "aws-lambda step-functions sqs akamai aem elasticsearch newrelic",
+    termStack: "go aws-lambda step-functions sqs akamai aem elasticsearch newrelic",
     termResult: "automated enterprise cache ops across multiple domains",
   },
   {
@@ -132,7 +134,7 @@ const projects = [
     key: "projects/content-migration.md",
     name: "Content Migration Engine",
     data: contentMigration,
-    termStack: "aws-lambda step-functions sqs s3 aem cf360",
+    termStack: "go aws-lambda step-functions sqs s3 aem cf360",
     termResult: "120K+ pages migrated, 98 component types",
   },
   {
@@ -214,7 +216,6 @@ files["contact.md"] = {
   lines: [
     "# Contact",
     "",
-    "Phone: +91 9619654093",
     "Email: aadityahemant24@gmail.com",
     "LinkedIn: https://linkedin.com/in/aaditya-hemant",
     "GitHub: https://github.com/AadityaH24",
@@ -225,7 +226,6 @@ files["contact.md"] = {
   html: marked.parse([
     "# Contact",
     "",
-    "Phone: +91 9619654093",
     "Email: aadityahemant24@gmail.com",
     "LinkedIn: https://linkedin.com/in/aaditya-hemant",
     "GitHub: https://github.com/AadityaH24",
@@ -240,7 +240,6 @@ files["contact.md"] = {
     "",
     "{",
     '  "email": "aadityahemant24@gmail.com",',
-    '  "phone": "+91 9619654093",',
     '  "linkedin": "https://linkedin.com/in/aaditya-hemant",',
     '  "github": "https://github.com/AadityaH24"',
     "}",

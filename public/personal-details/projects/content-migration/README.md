@@ -5,7 +5,7 @@ Designed and developed a configuration-driven migration platform to migrate cont
 ## My Ownership
 
 - End-to-end backend architecture
-- AWS Lambda orchestration
+- AWS Lambda (Go) orchestration
 - Amazon SQS integration
 - AWS Step Functions workflow
 - Amazon S3 configuration management

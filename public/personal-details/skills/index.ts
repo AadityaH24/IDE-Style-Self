@@ -30,7 +30,8 @@ export const skills = {
   "databases": [
     "Redis",
     "MongoDB",
-    "OpenSearch",
+    "Cosmos DB",
+    "Elasticsearch / OpenSearch",
     "SQL"
   ],
 
@@ -50,17 +51,37 @@ export const skills = {
     "azure": [
       "Functions",
       "Queues",
+      "Cosmos DB",
       "API Management"
     ]
   },
 
+  "messaging": [
+    "AWS SQS",
+    "Azure Queues",
+    "AWS Step Functions",
+    "Queue-Based Systems"
+  ],
+
   "architecture": [
+    "System Architecture",
+    "HLD",
+    "LLD",
+    "Distributed Systems",
     "Serverless",
     "Event-Driven Architecture",
     "Workflow Orchestration",
     "Cloud-Native Applications",
     "Scalable Backend Systems",
     "System Integration"
+  ],
+
+  "practices": [
+    "Architecture & Design Reviews",
+    "Solution Design",
+    "Sprint Planning",
+    "Backlog Prioritization",
+    "Mentoring"
   ],
 
   "caching": [
@@ -83,6 +104,7 @@ export const skills = {
   ],
 
   "devops": [
+    "Docker",
     "Git",
     "GitHub Actions",
     "Swagger / OpenAPI",
@@ -91,7 +113,7 @@ export const skills = {
 
   "ai": [
     "Claude",
-    "Copilot CLI",
+    "GitHub Copilot CLI",
     "OpenCode",
     "Ollama"
   ],
