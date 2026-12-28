@@ -345,6 +345,26 @@ a {
   color: var(--blue);
 }
 
+.markdown-preview img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.markdown-preview blockquote {
+  margin: 12px 0;
+  padding: 8px 14px;
+  border-left: 3px solid var(--orange);
+  background: #24292f;
+}
+
+.markdown-preview blockquote p {
+  margin: 0;
+}
+
 .markdown-preview hr {
   border: 0;
   border-top: 1px solid var(--border);
