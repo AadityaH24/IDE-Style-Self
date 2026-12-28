@@ -143,7 +143,7 @@ const projects = [
     key: "projects/screens.md",
     name: "Screens",
     data: screens,
-    termSteps: ["compile... ok", "status: v0.5, early build"],
+    termSteps: ["compile... ok"],
     termStack: "tauri rust html css javascript webgl",
     termResult: "7 layouts, 15 skins, 16 living wallpapers, 11 pets",
   },
