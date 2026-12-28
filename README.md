@@ -101,6 +101,7 @@ A VS Code-style bar at the bottom shows fake branch name, file type, cursor posi
 │       │   ├── cache-platform/  Cache Operations Platform
 │       │   ├── ai-cli/          AI CLI (Git worktree orchestration)
 │       │   ├── content-migration/ Content Migration Engine
+│       │   ├── screens/         Screens (Windows desktop app)
 │       │   └── run-club/        Out of Office Run Club
 │       ├── skills/
 │       │   └── index.ts         All skills (expertise, languages, cloud, etc.)

@@ -31,6 +31,7 @@ const education = read("education.md");
 const cachePlatform = readProject("cache-platform");
 const aiCli = readProject("ai-cli");
 const contentMigration = readProject("content-migration");
+const screens = readProject("screens");
 const runClub = readProject("run-club");
 const ideResume = readProject("ide-resume");
 
@@ -138,6 +139,14 @@ const projects = [
     termResult: "120K+ pages migrated, 98 component types",
   },
   {
+    key: "projects/screens.md",
+    name: "Screens",
+    data: screens,
+    termSteps: ["compile... ok", "status: v0.5, early build"],
+    termStack: "tauri rust html css javascript webgl",
+    termResult: "7 layouts, 15 skins, 16 living wallpapers, 11 pets",
+  },
+  {
     key: "projects/ide-resume.md",
     name: "VSCode Portfolio",
     data: ideResume,
@@ -176,9 +185,7 @@ for (const p of projects) {
     html: marked.parse(projLines.join("\n")),
     terminal: [
       `$ npm run build -- ${p.name.toLowerCase().replace(/\s+/g, "-")}`,
-      "compile... ok",
-      "validate... ok",
-      "deploy... ok",
+      ...(p.termSteps || ["compile... ok", "validate... ok", "deploy... ok"]),
       "",
       `stack: ${p.termStack}`,
       `result: ${p.termResult}`,
