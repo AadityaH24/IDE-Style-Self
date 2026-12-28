@@ -120,7 +120,7 @@ A VS Code-style bar at the bottom shows fake branch name, file type, cursor posi
 ## Updating content
 
 1. Edit files in `public/personal-details/`
-2. Run `npm run build` to regenerate `data.js` and copy `resume.pdf`
+2. Run `npm run build` to regenerate `data.js`, copy `resume.pdf` and update the asset versions in `index.html` (also run it after editing `styles.css` or `script.js`, so browsers don't use an old cached copy)
 3. Open `index.html` in a browser (or deploy to GitHub Pages)
 
 No server required — `index.html` works as a static file.
