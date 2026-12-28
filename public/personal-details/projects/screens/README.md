@@ -5,8 +5,6 @@ A Windows desktop app that replaces the look of the standard taskbar with switch
 Source: [github.com/AadityaH24/Screens](https://github.com/AadityaH24/Screens)
 Download: [latest release](https://github.com/AadityaH24/Screens/releases/latest)
 
-> **Status: early build (v0.5).** It is unsigned and has not been confirmed on a physical PC yet, so expect rough edges.
-
 ![The Glass Island preset: a floating pill bar, a glass clock wallpaper, three app shelves and two pets](public/personal-details/projects/screens/images/glass-island.jpg)
 
 ## What it does
