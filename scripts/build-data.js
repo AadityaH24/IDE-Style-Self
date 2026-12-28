@@ -1,3 +1,4 @@
+const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 const { marked } = require("marked");
@@ -295,3 +296,18 @@ const output = `window.resumeData = ${JSON.stringify({ files, commands }, null, 
 
 fs.writeFileSync(path.join(root, "data.js"), output, "utf-8");
 console.log("✓ data.js generated");
+
+// ── Version asset URLs ─────────────────────────────────
+// GitHub Pages lets browsers cache each file for 10 minutes. A content hash in
+// the URL stops a new index.html from running with an older cached data.js.
+
+const indexPath = path.join(root, "index.html");
+let indexHtml = fs.readFileSync(indexPath, "utf-8");
+for (const asset of ["styles.css", "data.js", "script.js"]) {
+  const hash = crypto.createHash("sha256").update(fs.readFileSync(path.join(root, asset))).digest("hex").slice(0, 10);
+  const pattern = new RegExp(`(href|src)="${asset.replace(".", "\\.")}(\\?v=[^"]*)?"`);
+  if (!pattern.test(indexHtml)) throw new Error(`${asset} is not referenced in index.html`);
+  indexHtml = indexHtml.replace(pattern, `$1="${asset}?v=${hash}"`);
+}
+fs.writeFileSync(indexPath, indexHtml, "utf-8");
+console.log("✓ asset versions updated in index.html");
